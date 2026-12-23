@@ -141,6 +141,11 @@ section.soft { background: var(--bg-soft); border-top: 1px solid var(--line); bo
 .contact-box .btn-primary { background: #fff; color: var(--navy); }
 .contact-box .btn-primary:hover { background: #f3e2cf; color: var(--navy); }
 
+/* Offene Stelle */
+#jobs .eyebrow { margin-bottom: 10px; }
+.job-box { background: #fff; }
+.job-box p { color: var(--muted); margin: 8px 0 18px; }
+
 /* Fuß */
 footer { background: #0b1f33; color: #b8c5d3; font-size: 14.5px; padding: 48px 0 40px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
