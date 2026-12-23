@@ -143,8 +143,10 @@ section.soft { background: var(--bg-soft); border-top: 1px solid var(--line); bo
 
 /* Offene Stelle */
 #jobs .eyebrow { margin-bottom: 10px; }
-.job-box { background: #fff; }
+.job-box { background: #fff; max-width: 560px; }
 .job-box p { color: var(--muted); margin: 8px 0 18px; }
+.job-box h3 { font-size: 20px; color: var(--navy); margin: 0 0 16px; }
+.job-box p a { white-space: nowrap; }
 
 /* Fuß */
 footer { background: #0b1f33; color: #b8c5d3; font-size: 14.5px; padding: 48px 0 40px; }
